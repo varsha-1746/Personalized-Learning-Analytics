@@ -1,6 +1,6 @@
 # Personalized Learning Analytics
 
-A simple Flask app that shows student performance data and recommends personalized learning paths.
+A simple Flask app that shows student performance data AI-Powered Student Learning Analytics Platform
 
 ## Run locally
 
